@@ -1,0 +1,208 @@
+body {
+  box-sizing: border-box;
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+}
+* {
+  scrollbar-width: none;
+}
+
+.ant-modal-root {
+  z-index: 20000 !important;
+}
+
+/* FULL PAGE LAYOUT */
+.category-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+.title {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  background: #f1f1f1;
+  border-radius: 12px;
+  padding: 5px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: #777;
+  font-size: 16px;
+}
+
+.tabs button.active {
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* SCROLLABLE CATEGORY LIST */
+.category-scroll {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 12px;
+  padding-right: 4px;
+}
+
+/* CATEGORY ITEM */
+.cat-item {
+  background: #fafafa;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cat-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* FIXED ADD BUTTON */
+.add-wrapper {
+  padding-top: 10px;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 14px;
+  background: #ffbb00;
+  border-radius: 12px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Transactionssssssssssssss
+
+/* Container */
+.tvp-container {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.tvp-container.open {
+  pointer-events: auto;
+  opacity: 1;
+}
+
+/* Overlay */
+.tvp-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+/* Bottom Sheet */
+.tvp-sheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -100%;
+  background: #fff;
+  border-radius: 18px 18px 0 0;
+  padding: 18px 22px;
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.15);
+  transition: bottom 0.33s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  max-height: 80%;
+  overflow-y: auto;
+}
+
+.tvp-container.open .tvp-sheet {
+  bottom: 0;
+}
+
+/* Drag handle */
+.tvp-drag-handle {
+  width: 44px;
+  height: 5px;
+  background: #d1d1d1;
+  border-radius: 50px;
+  margin: 0 auto 14px;
+}
+
+/* Title */
+.tvp-title {
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Rows */
+.tvp-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f1f1;
+  font-size: 15px;
+}
+
+.tvp-item strong {
+  font-weight: 600;
+}
+
+/* Coloring for amount */
+.amt.plus {
+  color: #0abf4f;
+}
+
+.amt.minus {
+  color: #d91e1e;
+}
+
+/* Scrollbar hide */
+.tvp-sheet::-webkit-scrollbar {
+  width: 4px;
+}
+.tvp-sheet::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 6px;
+}

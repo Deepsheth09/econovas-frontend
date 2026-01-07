@@ -1,0 +1,113 @@
+/* Wrap container for each field */
+.profile-field {
+  position: relative;
+}
+
+/* Edit icon */
+.edit-icon {
+  cursor: pointer;
+  position: absolute;
+  right: 10px;
+  top: 40px;
+  opacity: 0;
+  transition: 0.2s;
+  font-size: 18px;
+  color: #0d6efd;
+}
+
+/* Show on hover */
+.profile-field:hover .edit-icon {
+  opacity: 1;
+}
+
+/* input container */
+.editable-box {
+  position: relative;
+}
+
+/* Same as main sidebar design */
+.settings-sidebar {
+  width: 230px;
+  background: #f9fafb;
+  border-right: 1px solid #e5e7eb;
+  height: 100%;
+  padding: 20px;
+}
+
+/* Same brand styling */
+.brand {
+  font-weight: 700;
+}
+
+/* Menu container */
+
+/* SAME EXACT ITEM STYLING LIKE MAIN SIDEBAR */
+.settings-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  color: #374151;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.settings-item:hover {
+  background: #e8f0ff;
+  color: #0e3457ff;
+}
+
+.settings-item.active {
+  background: #0e3457ff !important;
+  color: white !important;
+}
+
+/* Same icon size */
+.settings-item .icon {
+  font-size: 18px;
+}
+
+/* Modern professional sidebar look */
+.sidebar-menu {
+  margin-top: 10px;
+}
+
+/* Each item */
+.side-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  margin-bottom: 6px;
+
+  border-radius: 8px;
+  color: #374151;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+/* Hover effect */
+.side-item:hover {
+  background: #e8f0ff;
+  color: #0e3457ff !important;
+}
+
+/* Active route highlight */
+.side-item.active {
+  background: #0e3457ff !important;
+  color: white !important;
+}
+
+/* Icon size */
+.side-item .icon {
+  font-size: 18px;
+}
+
+/* Brand text */
+.brand {
+  font-weight: 700;
+}
